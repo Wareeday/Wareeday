@@ -15,4 +15,4 @@ Research interests: neuro-symbolic AI, verification, trustworthy AI agents, retr
 
 Python • PyTorch • scikit-learn • LangChain • LangGraph • RAG • OR-Tools CP-SAT • SQL • OpenAI API
 
-Open to: research collaborations and PhD / research roles.
+Open to: research collaborations.
