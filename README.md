@@ -15,8 +15,4 @@ Research interests: neuro-symbolic AI, verification, trustworthy AI agents, retr
 
 Python • PyTorch • scikit-learn • LangChain • LangGraph • RAG • OR-Tools CP-SAT • SQL • OpenAI API
 
-## Find me
-
-- 🔗 LinkedIn: https://www.linkedin.com/in/wardamasood15/
-
 Open to: research collaborations and PhD / research roles.
